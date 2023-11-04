@@ -1,0 +1,8 @@
+# MS-Cobrança
+
+Objetivo: receber um arquivo CSV *pesado* e processar ele em back-end para que seja feito a cobrança por e-mail dos clientes em atraso.
+
+A estruturação do projeto foi em 2 sistemas sendo eles:
+
+1 - Back-end uma API em Laravel Lumen para controle do arquivo CSV recebido e processamento de pagamentos
+2 - Front-end feito em React para receber e listar o arquivo CSV em tela 
